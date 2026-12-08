@@ -1,0 +1,8 @@
+# Dependency names observed in recovered scripts; historical versions unverified.
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+shap
+ipython
