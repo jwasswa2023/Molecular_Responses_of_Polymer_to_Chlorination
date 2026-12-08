@@ -1,0 +1,16 @@
+# Dependency inventory; historical package versions should be recorded from run logs.
+numpy
+pandas
+scipy
+scikit-learn
+lightgbm
+joblib
+pyarrow
+rdkit
+requests
+urllib3
+openpyxl
+matplotlib
+matplotlib-inline
+psutil
+ipython
