@@ -1,0 +1,56 @@
+plot_order,Compound,functional_group,priority_level,n_polymers_detected,polymers_detected,curation_note
+1,Dibutyl phthalate,Plasticizers,HIGH,7,PA6;PCL;LDPE;PET;PP;PS;PVC,Established plasticizer or plasticizer-family chemistry.
+2,Dibutyl adipate,Plasticizers,HIGH,6,PCL;LDPE;PET;PP;PS;PVC,Established plasticizer or plasticizer-family chemistry.
+3,Bis(2-ethylhexyl) phthalate,Plasticizers,HIGH,4,LDPE;PP;PS;PVC,Established plasticizer or plasticizer-family chemistry.
+4,Diethyl phthalate,Plasticizers,HIGH,4,PCL;LDPE;PP;PS,Established plasticizer or plasticizer-family chemistry.
+5,Benzyl butyl phthalate,Plasticizers,HIGH,2,LDPE;PVC,Established plasticizer or plasticizer-family chemistry.
+6,Diisooctyl phthalate,Plasticizers,HIGH,1,PS,Established plasticizer or plasticizer-family chemistry.
+7,Dimethyl sebacate,Plasticizers,HIGH,1,PVC,Established plasticizer or plasticizer-family chemistry.
+8,Dioctyl phthalate,Plasticizers,HIGH,1,PP,Established plasticizer or plasticizer-family chemistry.
+9,N-Butylbenzenesulfonamide,Plasticizers,MODERATE,1,LDPE,Established polyamide plasticizer; detected LDPE relationship is indirect.
+10,"9-Octadecenamide, (Z)-","Slip agents, lubricants & processing aids",HIGH,7,PA6;PCL;LDPE;PET;PP;PS;PVC,Established fatty-acid/fatty-amide processing or lubricant chemistry.
+11,Palmitamide,"Slip agents, lubricants & processing aids",MODERATE,7,PA6;PCL;LDPE;PET;PP;PS;PVC,"Broader fatty-acid, lubricant, or material-formulation relevance; direct use in the detected polymer may be uncertain."
+12,Palmitelaidic acid,"Slip agents, lubricants & processing aids",MODERATE,5,PCL;LDPE;PP;PS;PVC,"Broader fatty-acid, lubricant, or material-formulation relevance; direct use in the detected polymer may be uncertain."
+13,Palmitoleic acid,"Slip agents, lubricants & processing aids",MODERATE,5,PCL;LDPE;PP;PS;PVC,"Broader fatty-acid, lubricant, or material-formulation relevance; direct use in the detected polymer may be uncertain."
+14,oleic acid,"Slip agents, lubricants & processing aids",MODERATE,4,PCL;LDPE;PS;PVC,"Broader fatty-acid, lubricant, or material-formulation relevance; direct use in the detected polymer may be uncertain."
+15,ELAIDIC ACID,"Slip agents, lubricants & processing aids",MODERATE,3,LDPE;PP;PVC,"Broader fatty-acid, lubricant, or material-formulation relevance; direct use in the detected polymer may be uncertain."
+16,"cis,cis-9,12-Octadecadien-1-ol","Slip agents, lubricants & processing aids",MODERATE,2,LDPE;PVC,"Broader fatty-acid, lubricant, or material-formulation relevance; direct use in the detected polymer may be uncertain."
+17,Octadecanamide,"Slip agents, lubricants & processing aids",HIGH,1,LDPE,Established fatty-acid/fatty-amide processing or lubricant chemistry.
+18,stearic acid,"Slip agents, lubricants & processing aids",HIGH,1,PVC,Established fatty-acid/fatty-amide processing or lubricant chemistry.
+19,DL-.beta.-Hydroxypalmitic acid,"Slip agents, lubricants & processing aids",MODERATE,1,PP,"Broader fatty-acid, lubricant, or material-formulation relevance; direct use in the detected polymer may be uncertain."
+20,Linoleic acid,"Slip agents, lubricants & processing aids",MODERATE,1,LDPE,"Broader fatty-acid, lubricant, or material-formulation relevance; direct use in the detected polymer may be uncertain."
+21,Methyl hexadecanoate,"Slip agents, lubricants & processing aids",MODERATE,1,LDPE,"Broader fatty-acid, lubricant, or material-formulation relevance; direct use in the detected polymer may be uncertain."
+22,Tris(2-butoxyethyl) phosphate,Flame retardants & organophosphate additives,HIGH,7,PA6;PCL;LDPE;PET;PP;PS;PVC,Established organophosphate additive or plasticizer chemistry.
+23,Diphenyl phosphate,Flame retardants & organophosphate additives,MODERATE,3,PA6;PET;PP,Possible organophosphate additive-related compound or transformation product.
+24,Tributyl phosphate,Flame retardants & organophosphate additives,HIGH,2,LDPE;PP,Established organophosphate additive or plasticizer chemistry.
+25,Triisobutyl phosphate,Flame retardants & organophosphate additives,HIGH,2,PA6;LDPE,Established organophosphate additive or plasticizer chemistry.
+26,Triphenylphosphate,Flame retardants & organophosphate additives,HIGH,1,PET,Established organophosphate additive or plasticizer chemistry.
+27,Diphenylamine,Stabilizers & antioxidants,MODERATE,5,PCL;LDPE;PP;PS;PVC,"Stabilizer, antioxidant, UV absorber, or related industrial-intermediate chemistry; exact use and polymer specificity require interpretation."
+28,4-(Phenylamino)phenol,Stabilizers & antioxidants,MODERATE,3,PCL;PP;PVC,"Stabilizer, antioxidant, UV absorber, or related industrial-intermediate chemistry; exact use and polymer specificity require interpretation."
+29,2-Naphthol,Stabilizers & antioxidants,MODERATE,2,PCL;PVC,"Stabilizer, antioxidant, UV absorber, or related industrial-intermediate chemistry; exact use and polymer specificity require interpretation."
+30,1-Naphthol,Stabilizers & antioxidants,MODERATE,1,LDPE,"Stabilizer, antioxidant, UV absorber, or related industrial-intermediate chemistry; exact use and polymer specificity require interpretation."
+31,"1-Piperidineethanol, 4-hydroxy-2,2,6,6-tetramethyl-",Stabilizers & antioxidants,MODERATE,1,PVC,"Stabilizer, antioxidant, UV absorber, or related industrial-intermediate chemistry; exact use and polymer specificity require interpretation."
+32,Octinoxate,Stabilizers & antioxidants,MODERATE,1,PP,"Stabilizer, antioxidant, UV absorber, or related industrial-intermediate chemistry; exact use and polymer specificity require interpretation."
+33,1-Hexadecanoyl-sn-glycerol,Surfactants & antistatic agents,HIGH,6,PA6;PCL;LDPE;PP;PS;PVC,Reported antistatic or plastics-processing application.
+34,Lauryl diethanolamide,Surfactants & antistatic agents,HIGH,5,PCL;LDPE;PP;PS;PVC,Reported antistatic or plastics-processing application.
+35,"2,4,7,9-Tetramethyl-5-decyne-4,7-diol",Surfactants & antistatic agents,MODERATE,5,PCL;LDPE;PP;PS;PVC,"Surfactant, wetting, antistatic, or formulation-related chemistry."
+36,Lauryldiethanolamine,Surfactants & antistatic agents,MODERATE,5,PCL;LDPE;PP;PS;PVC,"Surfactant, wetting, antistatic, or formulation-related chemistry."
+37,Surfynol PSA-336,Surfactants & antistatic agents,MODERATE,5,PA6;LDPE;PP;PS;PVC,"Surfactant, wetting, antistatic, or formulation-related chemistry."
+38,Tetradecyldiethanolamine,Surfactants & antistatic agents,MODERATE,5,PCL;LDPE;PP;PS;PVC,"Surfactant, wetting, antistatic, or formulation-related chemistry."
+39,N-Lauroylethanolamine,Surfactants & antistatic agents,MODERATE,2,PP;PVC,"Surfactant, wetting, antistatic, or formulation-related chemistry."
+40,Benzyldodecyldimethylammonium,Surfactants & antistatic agents,MODERATE,1,PVC,"Surfactant, wetting, antistatic, or formulation-related chemistry."
+41,16-Hydroxyhexadecanoic acid,Polymer building blocks & degradation-related chemistry,MODERATE,5,PCL;LDPE;PP;PS;PVC,"Polyester/feedstock, polymer modification, or broader material/transformation relevance; not necessarily a degradation product of the detected polymer."
+42,Adipic acid,Polymer building blocks & degradation-related chemistry,MODERATE,4,PA6;LDPE;PET;PVC,"Polyester/feedstock, polymer modification, or broader material/transformation relevance; not necessarily a degradation product of the detected polymer."
+43,10-Hydroxydecanoic acid,Polymer building blocks & degradation-related chemistry,MODERATE,3,PCL;PP;PVC,"Polyester/feedstock, polymer modification, or broader material/transformation relevance; not necessarily a degradation product of the detected polymer."
+44,4-Hydroxynonenal,Polymer building blocks & degradation-related chemistry,MODERATE,3,LDPE;PP;PVC,"Polyester/feedstock, polymer modification, or broader material/transformation relevance; not necessarily a degradation product of the detected polymer."
+45,AZELAIC ACID,Polymer building blocks & degradation-related chemistry,MODERATE,3,PCL;LDPE;PVC,"Polyester/feedstock, polymer modification, or broader material/transformation relevance; not necessarily a degradation product of the detected polymer."
+46,Sebacic acid monomethyl ester,Polymer building blocks & degradation-related chemistry,MODERATE,3,PA6;PET;PVC,"Polyester/feedstock, polymer modification, or broader material/transformation relevance; not necessarily a degradation product of the detected polymer."
+47,Caprolactone,Polymer building blocks & degradation-related chemistry,HIGH,1,PCL,Researcher-corrected annotation: original database label was GAMMA-CAPROLACTONE; curated as Caprolactone for the PCL study. Confirm structural/isomer assignment with supporting evidence before claiming definitive epsilon-caprolactone identification.
+48,12-Hydroxydodecanoic acid,Polymer building blocks & degradation-related chemistry,MODERATE,1,LDPE,"Polyester/feedstock, polymer modification, or broader material/transformation relevance; not necessarily a degradation product of the detected polymer."
+49,3-Hydroxycapric acid,Polymer building blocks & degradation-related chemistry,MODERATE,1,LDPE,"Polyester/feedstock, polymer modification, or broader material/transformation relevance; not necessarily a degradation product of the detected polymer."
+50,Abietic acid,Polymer building blocks & degradation-related chemistry,MODERATE,1,LDPE,"Polyester/feedstock, polymer modification, or broader material/transformation relevance; not necessarily a degradation product of the detected polymer."
+51,Brassylic acid,Polymer building blocks & degradation-related chemistry,MODERATE,1,PVC,"Polyester/feedstock, polymer modification, or broader material/transformation relevance; not necessarily a degradation product of the detected polymer."
+52,Dodecanedioic acid,Polymer building blocks & degradation-related chemistry,MODERATE,1,PVC,"Polyester/feedstock, polymer modification, or broader material/transformation relevance; not necessarily a degradation product of the detected polymer."
+53,OMEGA-HYDROXYDODECANOATE,Polymer building blocks & degradation-related chemistry,MODERATE,1,LDPE,"Polyester/feedstock, polymer modification, or broader material/transformation relevance; not necessarily a degradation product of the detected polymer."
+54,sorbic acid,Polymer building blocks & degradation-related chemistry,MODERATE,1,PCL,"Polyester/feedstock, polymer modification, or broader material/transformation relevance; not necessarily a degradation product of the detected polymer."
+55,SUBERIC ACID,Polymer building blocks & degradation-related chemistry,MODERATE,1,PVC,"Polyester/feedstock, polymer modification, or broader material/transformation relevance; not necessarily a degradation product of the detected polymer."
